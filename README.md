@@ -31,13 +31,13 @@ Estudiante de la Universidad Champagnat con experiencia en desarrollo web, sopor
 
 ## 🚀 Proyectos
 
-### [Fintrac](https://github.com/AlejoVallsCura/fintrac) — Finanzas personales
-Aplicación web para registrar ingresos y gastos con dashboard de visualización, gráficos mensuales y autenticación de usuarios.
-`Next.js 16` `TypeScript` `Prisma 7` `PostgreSQL` `NextAuth v5` `Recharts`
-
 ### [Odentara](https://github.com/AlejoVallsCura/Odentara) — SaaS para clínicas odontológicas
 Plataforma multi-tenant para gestión de turnos, pacientes, historias clínicas y facturación.
 `JavaScript` `Spring Boot` `MySQL`
+
+### [Fintrac](https://github.com/AlejoVallsCura/fintrac) — Finanzas personales
+Aplicación web para registrar ingresos y gastos con dashboard de visualización, gráficos mensuales y autenticación de usuarios.
+`Next.js 16` `TypeScript` `Prisma 7` `PostgreSQL` `NextAuth v5` `Recharts`
 
 ---
 
